@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Online Code Editor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>Online Code Editor</h1>
+
+    <div class="editor-container">
+
+        <div class="panel">
+            <h3>HTML</h3>
+            <div id="htmlEditor" class="editor"></div>
+        </div>
+
+        <div class="panel">
+            <h3>CSS</h3>
+            <div id="cssEditor" class="editor"></div>
+        </div>
+
+        <div class="panel">
+            <h3>JavaScript</h3>
+            <div id="jsEditor" class="editor"></div>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button onclick="runCode()">Run Code</button>
+    </div>
+
+    <h3>Output</h3>
+
+    <iframe id="output"></iframe>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.32.6/ace.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
